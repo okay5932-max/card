@@ -1,0 +1,65 @@
+{
+  "pageTitle": "一封新年的信",
+  "envelopeHint": "轻触火漆，拆开新年的信",
+  "scratchGreeting": "亲爱的你：",
+  "scratchScript": "Happy New Year",
+  "scratchBody": "新年快乐\n万事胜意",
+  "scratchSignature": "—— 某某",
+  "scratchDate": "2027.01.01",
+  "scratchHint": "刮开金箔，接住新年好运",
+  "finalScript": "Happy New Year",
+  "finalTitle": "新年快乐",
+  "finalSubtitle": "2027，愿你所行皆坦途\n所求皆如愿",
+  "finalSignature": "某某 · 2027.01.01",
+  "countdownText": "新年的信，零点准时拆开",
+  "sealLetter": "27",
+  "colors": {
+    "accent": "#e3c27f",
+    "bgInner": "#2b2213",
+    "bgOuter": "#060504",
+    "paper": "#fbf7ee",
+    "ink": "#3a2c14",
+    "scratchCover": "#d2ad5e",
+    "envelope": "#e9dcc0",
+    "seal": "#c9a24e"
+  },
+  "effect": "sparkle",
+  "ambient": "glow",
+  "scratchStyle": "foil",
+  "envelopeTrim": true,
+  "styles": {
+    "script": {
+      "font": "greatVibes",
+      "size": 1,
+      "color": "#e3c27f",
+      "bold": false,
+      "italic": false,
+      "align": "center"
+    },
+    "title": {
+      "font": "notoSerif",
+      "size": 1,
+      "color": "#f6e7c4",
+      "bold": false,
+      "italic": false,
+      "align": "center"
+    },
+    "body": {
+      "font": "notoSerif",
+      "size": 1,
+      "color": "#3a2c14",
+      "bold": false,
+      "italic": false,
+      "align": "center"
+    },
+    "signature": {
+      "font": "notoSerif",
+      "size": 1,
+      "color": "#e3c27f",
+      "bold": false,
+      "italic": false,
+      "align": "center"
+    }
+  },
+  "openAt": "2027-01-01T00:00"
+}
