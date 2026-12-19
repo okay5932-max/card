@@ -1,0 +1,44 @@
+{
+  "mode": "card3d",
+  "pageTitle": "零点的祝福",
+  "loadingScript": "New Year Cards",
+  "loadingText": "A little midnight magic is on its way…",
+  "loadingFetch": "正在取信…",
+  "coverScene": "newyear",
+  "coverScript": "Happy New Year",
+  "coverTitle": "新年快乐",
+  "coverSub": "2027 · 01 · 01  00:00",
+  "letterTo": "Dear 你，",
+  "letterBody": "零点的钟声响起时，\n想第一个对你说：新年快乐。\n愿 2027 的你，\n所行皆坦途，所求皆如愿，\n把喜欢的日子，都过成诗。",
+  "letterFrom": "—— 某某",
+  "letterDate": "2027.01.01",
+  "photoCaption": "",
+  "openHint": "轻触贺卡，打开它",
+  "zoomHint": "双击或双指张开，可以放大读信",
+  "backText": "Happy 2027",
+  "countdownText": "零点的祝福，还在路上",
+  "colors": {
+    "accent": "#c9a35a",
+    "bgInner": "#f8f5f0",
+    "bgOuter": "#e3dcd2",
+    "paper": "#fbf7ef",
+    "ink": "#2f2a3a",
+    "cover": "#1f2648"
+  },
+  "styles": {
+    "script": {
+      "font": "pinyon",
+      "color": "#d8b46c"
+    },
+    "title": {
+      "font": "notoSerif",
+      "color": "#f3ead8"
+    },
+    "letter": {
+      "font": "wenkai",
+      "color": "#2f2a3a",
+      "align": "left"
+    }
+  },
+  "openAt": "2027-01-01T00:00"
+}

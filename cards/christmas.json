@@ -1,0 +1,43 @@
+{
+  "mode": "card3d",
+  "pageTitle": "你有一封平安夜的信",
+  "loadingScript": "Christmas Cards",
+  "loadingText": "A little Christmas magic is on its way…",
+  "loadingFetch": "正在取信…",
+  "coverScene": "xmas",
+  "coverScript": "Merry Christmas",
+  "coverTitle": "平安夜快乐",
+  "coverSub": "2026 · 12 · 24",
+  "letterTo": "Dear 你，",
+  "letterBody": "今晚的风有点冷，\n但想到能把祝福寄给你，\n心里就暖暖的。\n愿你的冬天有热可可，\n有初雪，也有好梦；\n愿你被这个世界温柔以待。\n平安夜快乐，岁岁平安。",
+  "letterFrom": "—— 某某",
+  "letterDate": "2026.12.24",
+  "photoCaption": "",
+  "openHint": "轻触贺卡，打开它",
+  "zoomHint": "双击或双指张开，可以放大读信",
+  "backText": "Made with love",
+  "countdownText": "平安夜的信，还在路上",
+  "colors": {
+    "accent": "#c09a52",
+    "bgInner": "#fbf8f3",
+    "bgOuter": "#e7dfd3",
+    "paper": "#fbf6ec",
+    "ink": "#3a2f28",
+    "cover": "#f4ede0"
+  },
+  "styles": {
+    "script": {
+      "font": "pinyon",
+      "color": "#b8914a"
+    },
+    "title": {
+      "font": "notoSerif",
+      "color": "#5a4636"
+    },
+    "letter": {
+      "font": "wenkai",
+      "color": "#3b302a",
+      "align": "left"
+    }
+  }
+}
