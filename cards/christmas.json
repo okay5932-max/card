@@ -39,5 +39,9 @@
       "color": "#3b302a",
       "align": "left"
     }
-  }
+  },
+  "music": "music/silent-night.mp3",
+  "musicStart": 0,
+  "musicEnd": 0,
+  "musicVolume": 0.6
 }

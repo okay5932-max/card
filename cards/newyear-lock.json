@@ -40,5 +40,9 @@
       "align": "left"
     }
   },
-  "openAt": "2027-01-01T00:00"
+  "openAt": "2027-01-01T00:00",
+  "music": "music/auld-lang-syne.mp3",
+  "musicStart": 0,
+  "musicEnd": 0,
+  "musicVolume": 0.6
 }

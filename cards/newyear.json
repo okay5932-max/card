@@ -39,5 +39,9 @@
       "color": "#2f2a3a",
       "align": "left"
     }
-  }
+  },
+  "music": "music/auld-lang-syne.mp3",
+  "musicStart": 0,
+  "musicEnd": 0,
+  "musicVolume": 0.6
 }
