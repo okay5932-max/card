@@ -18,21 +18,23 @@
   "backText": "Happy 2027",
   "countdownText": "零点的祝福，还在路上",
   "colors": {
-    "accent": "#c9a35a",
-    "bgInner": "#f8f5f0",
-    "bgOuter": "#e3dcd2",
+    "accent": "#d4ad62",
+    "bgInner": "#2e2b56",
+    "bgOuter": "#100f22",
     "paper": "#fbf7ef",
     "ink": "#2f2a3a",
-    "cover": "#1f2648"
+    "cover": "#1f2648",
+    "envelope": "#f6efe1",
+    "seal": "#2b3572"
   },
   "styles": {
     "script": {
       "font": "pinyon",
-      "color": "#d8b46c"
+      "color": "#e6c27a"
     },
     "title": {
       "font": "notoSerif",
-      "color": "#f3ead8"
+      "color": "#f6eedb"
     },
     "letter": {
       "font": "wenkai",
@@ -40,9 +42,21 @@
       "align": "left"
     }
   },
-  "openAt": "2027-01-01T00:00",
   "music": "music/auld-lang-syne.mp3",
   "musicStart": 0,
   "musicEnd": 0,
-  "musicVolume": 0.6
+  "musicVolume": 0.6,
+  "intro": true,
+  "introHint": "轻触信封，盖上邮戳",
+  "envelopeTo": "亲爱的你",
+  "envelopeFrom": "某某",
+  "postmarkText": "HAPPY NEW YEAR · 新年快乐",
+  "postmarkDate": "2027.01.01",
+  "sealLetter": "",
+  "ending": true,
+  "finalScript": "Happy New Year",
+  "finalTitle": "2027 · 新年快乐",
+  "finalSubtitle": "零点的烟花替我说：\n新的一年，愿你被爱包围，\n所行皆坦途，所愿皆实现。",
+  "finalSignature": "—— 某某 · 2027.01.01",
+  "openAt": "2027-01-01T00:00"
 }

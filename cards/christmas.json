@@ -18,21 +18,23 @@
   "backText": "Made with love",
   "countdownText": "平安夜的信，还在路上",
   "colors": {
-    "accent": "#c09a52",
-    "bgInner": "#fbf8f3",
-    "bgOuter": "#e7dfd3",
+    "accent": "#c9a25a",
+    "bgInner": "#f4eee5",
+    "bgOuter": "#d8cdbd",
     "paper": "#fbf6ec",
     "ink": "#3a2f28",
-    "cover": "#f4ede0"
+    "cover": "#f4ede0",
+    "envelope": "#f8f1e4",
+    "seal": "#9b2a2c"
   },
   "styles": {
     "script": {
       "font": "pinyon",
-      "color": "#b8914a"
+      "color": "#e0bb6e"
     },
     "title": {
       "font": "notoSerif",
-      "color": "#5a4636"
+      "color": "#f7eedb"
     },
     "letter": {
       "font": "wenkai",
@@ -43,5 +45,17 @@
   "music": "music/silent-night.mp3",
   "musicStart": 0,
   "musicEnd": 0,
-  "musicVolume": 0.6
+  "musicVolume": 0.6,
+  "intro": true,
+  "introHint": "轻触信封，盖上邮戳",
+  "envelopeTo": "亲爱的你",
+  "envelopeFrom": "某某",
+  "postmarkText": "CHRISTMAS EVE · 平安夜",
+  "postmarkDate": "2026.12.24",
+  "sealLetter": "",
+  "ending": true,
+  "finalScript": "Merry Christmas",
+  "finalTitle": "平安夜快乐",
+  "finalSubtitle": "愿你今夜好梦，\n愿你岁岁平安，\n愿所有的温暖，都刚好落在你身上。",
+  "finalSignature": "—— 某某 · 2026.12.24"
 }
