@@ -77,7 +77,7 @@
   "musicStart": 0,
   "musicEnd": 0,
   "musicVolume": 0.6,
-  "openAt": "2026-12-23T23:43",
+  "openAt": "2026-12-24T19:30",
   "countdownText": "平安夜的信，还在路上",
   "particles": true,
   "effect": "butterfly",
@@ -121,5 +121,5 @@
   "liner": "goldflake",
   "linerColor": "#f8dcc4",
   "endingSeal": false,
-  "publishedAt": "2026-12-23T15:41:24.049Z"
+  "publishedAt": "2026-12-23T15:51:46.285Z"
 }
